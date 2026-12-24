@@ -71,6 +71,7 @@ Maintained by [Deep Shah](https://shahdeep.ca). Everything here is checked by a 
 
 - [Find inactive Copilot users](https://practical365.com/inactive-copilot-users/) - Script walkthrough for reclaiming unused licenses; some readers report Graph audit errors, so test first.
 - [Original skills in this repo](skills/README.md) - Skills that guide an assistant through readiness, oversharing and licence reviews.
+- [SharePoint permissions report](https://github.com/jurjans/sharepoint-permissions-report) - Read-only PnP PowerShell script that lists sharing links, Everyone grants, guests and broken inheritance in SharePoint Online sites as one CSV file, for a check before an AI assistant is switched on.
 
 ## Agent skills
 
